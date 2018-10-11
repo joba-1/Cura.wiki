@@ -25,8 +25,9 @@ sudo zypper install gcc autoconf cmake make git python3
 
 ```
 sudo zypper in python3-scipy python3-pip python3-zeroconf
-sudo pip3 install pyserial PyQt5==5.10 shapely
+sudo pip3 install pyserial PyQt5==5.10 shapely numpy-stl
 ```
+numpy-stl is optional, but increases performance
 
 ## The build process
 ### Empty work directory
@@ -64,11 +65,14 @@ cd ..
 ```
 
 ### libArcus
+I needed to use install prefix /usr, since the standard /usr/local is not searched for libraries.
+Not doing this made CuraEngine fail to start which can be noticed only in debug messages during app start.
+A symptom is, that slicing wont start - or end for that matter - although gui says it is running.
 ```
 git clone https://github.com/Ultimaker/libArcus.git
 cd libArcus/
 mkdir build && cd build
-cmake .. 
+cmake -DCMAKE_INSTALL_PREFIX=/usr ..
 make -j4
 sudo make install
 # I think this is not required...
