@@ -36,7 +36,16 @@ mkdir cura
 cd cura
 ```
 
-### sip
+### libCharon
+not sure about this one...
+```
+git clone https://github.com/Ultimaker/libCharon
+cd libCharon/
+sudo python3 setup.py install
+cd ..
+```
+
+### sipc
 ```
 wget https://sourceforge.net/projects/pyqt/files/sip/sip-4.19.13/sip-4.19.13.tar.gz
 tar xzvf sip-4.19.13.tar.gz 
@@ -129,8 +138,9 @@ PYTHONPATH=$PWD/../Uranium:$PYTHONPATH python3 cura_app.py
 ```
 
 ### Configuration of the app
-The appImage seems to have some things preconfigured, so there are some differences.
+The appImage seems to have some things preconfigured, it looked a bit different than this source version.
 * I had to start the app twice to have some working directories and config files.
 * I had to setup my Anycubic Kossel Pulley as deltaBot or Kossel Pro printer with other geometry and nozzle, as usual...
-* There were no materials configured. I had to import them from the fdm_materials directory.
+* There were no materials configured. I had to import them all from the fdm_materials directory.
+* A screen size of 1600x900 is too small. Would be nice to have a display space saving theme. How?
 * more?
