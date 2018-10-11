@@ -24,7 +24,7 @@ sudo zypper install gcc autoconf cmake make git python3
 ## More specific prerequisites from my command history
 
 ```
-sudo zypper in python3-scipy python3-pip
+sudo zypper in python3-scipy python3-pip python3-zeroconf
 sudo pip3 install pyserial PyQt5==5.10 shapely
 ```
 
@@ -115,13 +115,13 @@ git clone git@github.com:joba-1/Cura.git
 cd Cura
 ln -s /usr/local/bin/CuraEngine .
 ln -s ../fdm_materials fdm_materials
-export PYTHONPATH=$PWD/../Uranium:${PYTHONPATH}
+
 ```
  
 ### Start the app
 and finally...
 ```
-python3 cura_app.py
+export PYTHONPATH=$PWD/../Uranium:${PYTHONPATH} python3 cura_app.py
 ```
 
 ### Configuration of the app
