@@ -121,7 +121,7 @@ ln -s ../fdm_materials fdm_materials
 ### Start the app
 and finally...
 ```
-export PYTHONPATH=$PWD/../Uranium:${PYTHONPATH} python3 cura_app.py
+PYTHONPATH=$PWD/../Uranium:$PYTHONPATH python3 cura_app.py
 ```
 
 ### Configuration of the app
