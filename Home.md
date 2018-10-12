@@ -1,5 +1,7 @@
 # Welcome to the Cura on openSUSE Wiki!
 
+Disclaimer: I moved this page to the [Ultimaker repository](https://github.com/Ultimaker/Cura/wiki/Running-Cura-from-Source-on-openSUSE) where it probably will be more current.
+
 ## Motivation
 Currently the published app images 3.4 and latest 3.5 do not work with my printer.
 It seems like a communication issue between cura's usbserial code and marlin 1.1.9.
